@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Practice Mode | Typing Speed Tester</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="app-header">
+    <div class="logo">
+      <a href="index.html">
+        <h1>Typing Speed Tester</h1>
+      </a>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="practice.html" class="active">Practice</a>
+      <a href="SpeedTest.html">Typing Test</a>
+    </nav>
+  </header>
+
+  <main class="practice-mode-page">
+    <section class="card typing-card">
+      <div class="practice-mode-head">
+        <h2 id="practiceModeTitle">Practice Mode</h2>
+        <p id="practiceModeHint">Type the text exactly as shown. Backspace is disabled.</p>
+      </div>
+
+      <div id="customTextWrap" class="custom-text-wrap" hidden>
+        <label for="customTextInput">Paste Custom Text</label>
+        <textarea id="customTextInput" class="typing-textarea" placeholder="Paste your text here..."></textarea>
+        <button type="button" id="loadCustomBtn" class="action-btn">Load Text</button>
+      </div>
+
+      <div class="paragraph-display">
+        <p id="practiceParagraphText" class="paragraph-text"></p>
+      </div>
+
+      <div class="typing-form">
+        <label for="practiceTypingInput">Start Typing</label>
+        <textarea id="practiceTypingInput" class="typing-textarea" placeholder="Start typing here..."></textarea>
+      </div>
+
+      <div class="practice-stats-grid">
+        <div class="result-item">
+          <h4>Time</h4>
+          <p id="practiceTimer">00:00</p>
+        </div>
+        <div class="result-item">
+          <h4>WPM</h4>
+          <p id="practiceWpm">0</p>
+        </div>
+        <div class="result-item">
+          <h4>Accuracy</h4>
+          <p id="practiceAccuracy">0.0%</p>
+        </div>
+        <div class="result-item">
+          <h4>Errors</h4>
+          <p id="practiceErrors">0</p>
+        </div>
+      </div>
+
+      <section id="practiceResultPanel" class="practice-result-panel" hidden>
+        <h3>Practice Completed</h3>
+        <div class="practice-stats-grid">
+          <div class="result-item">
+            <h4>Final Time</h4>
+            <p id="finalPracticeTimer">00:00</p>
+          </div>
+          <div class="result-item">
+            <h4>Final WPM</h4>
+            <p id="finalPracticeWpm">0</p>
+          </div>
+          <div class="result-item">
+            <h4>Final Accuracy</h4>
+            <p id="finalPracticeAccuracy">0.0%</p>
+          </div>
+          <div class="result-item">
+            <h4>Final Errors</h4>
+            <p id="finalPracticeErrors">0</p>
+          </div>
+          <div class="result-item">
+            <h4>Total Characters</h4>
+            <p id="finalPracticeChars">0</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="action-buttons">
+        <button type="button" id="newPracticeTextBtn" class="action-btn">New Text</button>
+        <button type="button" id="resetPracticeBtn" class="action-btn">Reset</button>
+        <a href="practice.html">
+          <button type="button" class="footer-btn">Back to Practice</button>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script src="nav-toggle.js"></script>
+  <script src="highlight.js"></script>
+  <script src="practice-mode.js"></script>
+</body>
+
+</html>
